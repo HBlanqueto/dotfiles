@@ -3,6 +3,12 @@
 {
   hardware.graphics.enable = true;
 
+  qt = {
+    enable = true;
+    platformTheme = "gnome";
+    style = "adwaita-dark";
+  };
+
   services = {
     desktopManager.gnome.enable = true;
 

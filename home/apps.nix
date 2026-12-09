@@ -8,6 +8,7 @@
     karere
     onlyoffice-desktopeditors
     vscode
+    trezor-suite
     telegram-desktop
     bitwarden-desktop
   ];
@@ -32,6 +33,17 @@
     "x-scheme-handler/unknown" = "firefox.desktop";
     "x-scheme-handler/tg" = "org.telegram.desktop.desktop";
     "x-scheme-handler/tonsite" = "org.telegram.desktop.desktop";
+    "x-scheme-handler/trezorsuite" = "trezor-suite.desktop";
+    "x-scheme-handler/bitcoin" = "trezor-suite.desktop";
+    "x-scheme-handler/litecoin" = "trezor-suite.desktop";
+    "x-scheme-handler/bitcoincash" = "trezor-suite.desktop";
+    "x-scheme-handler/bitcoingold" = "trezor-suite.desktop";
+    "x-scheme-handler/dash" = "trezor-suite.desktop";
+    "x-scheme-handler/digibyte" = "trezor-suite.desktop";
+    "x-scheme-handler/dogecoin" = "trezor-suite.desktop";
+    "x-scheme-handler/namecoin" = "trezor-suite.desktop";
+    "x-scheme-handler/vertcoin" = "trezor-suite.desktop";
+    "x-scheme-handler/zcash" = "trezor-suite.desktop";
     "x-scheme-handler/bitwarden" = "bitwarden.desktop";
     "x-scheme-handler/claude-cli" = "claude-code-url-handler.desktop";
     "text/css" = "code.desktop";

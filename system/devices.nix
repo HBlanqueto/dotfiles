@@ -12,6 +12,9 @@ in
     detected.fingerprint.enable = false;
   };
 
+  # trezor-udev-rules assigns the device to this group, which only services.trezord creates.
+  users.groups.trezord = { };
+
   services = {
     fwupd.enable = true;
     ucodenix.enable = true;
@@ -25,7 +28,11 @@ in
     # iPhone USB tethering.
     usbmuxd.enable = true;
 
-    udev.packages = [ pkgs.brightnessctl ];
+    udev.packages = [
+      pkgs.brightnessctl
+      # Trezor Suite bundles its own bridge and only needs USB access.
+      pkgs.trezor-udev-rules
+    ];
   };
 
   boot = {

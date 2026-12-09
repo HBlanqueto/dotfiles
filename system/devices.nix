@@ -22,12 +22,14 @@ in
       drivers = [ pkgs.epson-escpr ];
     };
 
-    trezord.enable = true;
-
     # iPhone USB tethering.
     usbmuxd.enable = true;
 
-    udev.packages = [ pkgs.brightnessctl ];
+    udev.packages = [
+      pkgs.brightnessctl
+      # Trezor Suite bundles its own bridge and only needs USB access.
+      pkgs.trezor-udev-rules
+    ];
   };
 
   boot = {

@@ -8,6 +8,4 @@
     ''
     + builtins.readFile ./wezterm.lua;
   };
-
-  programs.foot.enable = true;
 }

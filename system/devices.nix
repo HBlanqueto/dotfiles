@@ -12,6 +12,9 @@ in
     detected.fingerprint.enable = false;
   };
 
+  # trezor-udev-rules assigns the device to this group, which only services.trezord creates.
+  users.groups.trezord = { };
+
   services = {
     fwupd.enable = true;
     ucodenix.enable = true;

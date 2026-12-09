@@ -11,6 +11,7 @@
 
   home = {
     stateVersion = "26.05";
+    packages = [ pkgs.adw-gtk3 ];
 
     sessionVariables = {
       BROWSER = "${pkgs.firefox}/bin/firefox";
@@ -26,7 +27,7 @@
 
   dconf.settings."org/gnome/desktop/interface" = {
     color-scheme = "prefer-dark";
-    gtk-theme = "Adwaita";
+    gtk-theme = "adw-gtk3-dark";
     accent-color = "blue";
   };
 

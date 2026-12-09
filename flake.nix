@@ -3,6 +3,9 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    # Toolchain of the custom kernel. `rebuild-nixos update-*` leaves it alone so the kernel is not
+    # rebuilt on every nixpkgs bump; refresh it with `nix flake update nixpkgs-kernel`.
+    nixpkgs-kernel.url = "github:nixos/nixpkgs/nixos-unstable";
 
     home.url = "github:nix-community/home-manager";
     home.inputs.nixpkgs.follows = "nixpkgs";

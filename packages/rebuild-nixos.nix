@@ -2,6 +2,7 @@
   writeShellApplication,
   nix,
   git,
+  jq,
 }:
 
 writeShellApplication {
@@ -9,6 +10,7 @@ writeShellApplication {
   runtimeInputs = [
     nix
     git
+    jq
   ];
   text = builtins.readFile ./rebuild-nixos.sh;
 

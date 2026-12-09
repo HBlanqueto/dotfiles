@@ -49,6 +49,8 @@ in
 
     serviceConfig = {
       Type = "oneshot";
+      # Stays active after boot, so a switch does not play it again.
+      RemainAfterExit = true;
       ExecStartPre = [
         "${amixer} Master 100% unmute"
         "${amixer} Speaker 100% unmute"

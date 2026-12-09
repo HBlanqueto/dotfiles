@@ -36,7 +36,9 @@ fi
 
 if [ "$update" = 1 ]; then
     echo "== nix flake update ($repo) =="
-    nix flake update --flake "$repo"
+    # Every input except nixpkgs-kernel: a new toolchain would rebuild the kernel.
+    mapfile -t inputs < <(jq -r '.nodes.root.inputs | keys[] | select(. != "nixpkgs-kernel")' "$repo/flake.lock")
+    nix flake update --flake "$repo" "${inputs[@]}"
 fi
 
 sudo=()

@@ -2,6 +2,7 @@
 # the NixOS kernel: this one has no Intel CPU support and only this laptop's drivers.
 {
   config,
+  inputs,
   lib,
   pkgs,
   ...
@@ -9,7 +10,10 @@
 
 let
   isL14Gen2a = (config.hardware.facter.report.smbios.system.version or "") == "ThinkPad L14 Gen 2a";
-  kernel = import ./kernel.nix { inherit pkgs lib; };
+  kernel = import ./kernel.nix {
+    pkgs = inputs.nixpkgs-kernel.legacyPackages.${pkgs.stdenv.hostPlatform.system};
+    inherit lib;
+  };
 in
 {
   config = lib.mkIf isL14Gen2a {

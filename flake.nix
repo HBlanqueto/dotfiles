@@ -26,6 +26,15 @@
 
     nix-index-database.url = "github:nix-community/nix-index-database";
     nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
+
+    malaysia.url = "github:HBlanqueto/malaysia/the-culling-branch";
+    malaysia.inputs.nixpkgs.follows = "nixpkgs";
+
+    fushi.url = "github:HBlanqueto/fushi";
+    fushi.inputs.nixpkgs.follows = "nixpkgs";
+
+    malaysia-icon-theme.url = "github:HBlanqueto/malaysia-icon-theme";
+    malaysia-icon-theme.flake = false;
   };
 
   outputs =
@@ -50,6 +59,7 @@
           ./hardware/kernel/l14g2
           ./system/nix.nix
           ./system/desktop.nix
+          ./system/malaysia.nix
           ./system/fonts.nix
           ./system/audio.nix
           ./system/network.nix

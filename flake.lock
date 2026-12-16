@@ -257,11 +257,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797395852,
-        "narHash": "sha256-si2cD8wT3PUCgJkxtLMJkDRBNUpBs7RPNp2UQ5wSfJs=",
+        "lastModified": 1797398584,
+        "narHash": "sha256-Ql9XQkUD9+evbV1R0pJgtZ58vlWGzrn0qN8rOv1d4Ds=",
         "owner": "HBlanqueto",
         "repo": "malaysia",
-        "rev": "0150cc8317450ec9d65de4f3106fb9ef99c6490f",
+        "rev": "2bf0895ebbbd19999d9eb0c285e6e961c4fda9b6",
         "type": "github"
       },
       "original": {

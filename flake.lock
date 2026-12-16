@@ -249,19 +249,37 @@
         "type": "github"
       }
     },
+    "libadwaita": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797444937,
+        "narHash": "sha256-9F7i+Ps43ZzXQVlxZKJ2wY7H3ds3hj/jVnFKFdMtoJs=",
+        "owner": "HBlanqueto",
+        "repo": "libadwaita",
+        "rev": "ffcc0fcc4652f3209086a5c780ab67e058d82e0b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "HBlanqueto",
+        "repo": "libadwaita",
+        "rev": "ffcc0fcc4652f3209086a5c780ab67e058d82e0b",
+        "type": "github"
+      }
+    },
     "malaysia": {
       "inputs": {
         "barrierkit": "barrierkit_2",
+        "libadwaita": "libadwaita",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1797406873,
-        "narHash": "sha256-39kw6rwfZtK+5zcaMw9K0A2TGrEV8HScQskiJm5JgTY=",
+        "lastModified": 1797446427,
+        "narHash": "sha256-GMf+UM2VAx0xhmymz9gyI+nnnC328mntKMmLE41NWhU=",
         "owner": "HBlanqueto",
         "repo": "malaysia",
-        "rev": "cf9a8c7b06f5ee194236dd1c64edebbce84dc2ec",
+        "rev": "0dfeed9647bccaadc073b3fbd45ef97634e80c96",
         "type": "github"
       },
       "original": {

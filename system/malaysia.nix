@@ -19,5 +19,8 @@ in
     };
   };
 
-  environment.sessionVariables.MALAYSIA_WALLPAPER = "${config.users.users.humbe.home}/.local/share/backgrounds/2026-12-09-09-09-21-bg-3.jpg";
+  environment.sessionVariables = {
+    MALAYSIA_WALLPAPER = "${config.users.users.humbe.home}/.local/share/backgrounds/2026-12-09-09-09-21-bg-3.jpg";
+    CLAUDE_PASSWORD_STORE = "gnome-libsecret";
+  };
 }

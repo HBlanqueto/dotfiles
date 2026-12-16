@@ -20,7 +20,7 @@ in
   };
 
   environment.sessionVariables = {
-    MALAYSIA_WALLPAPER = "${config.users.users.humbe.home}/.local/share/backgrounds/2026-12-09-09-09-21-bg-3.jpg";
+    MALAYSIA_WALLPAPER = "${config.users.users.humbe.home}/Imágenes/Collection/macOS/macOS Golden Gate.heic";
     CLAUDE_PASSWORD_STORE = "gnome-libsecret";
     XKB_DEFAULT_LAYOUT = "es";
   };

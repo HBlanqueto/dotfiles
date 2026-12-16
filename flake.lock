@@ -257,11 +257,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797398584,
-        "narHash": "sha256-Ql9XQkUD9+evbV1R0pJgtZ58vlWGzrn0qN8rOv1d4Ds=",
+        "lastModified": 1797406873,
+        "narHash": "sha256-39kw6rwfZtK+5zcaMw9K0A2TGrEV8HScQskiJm5JgTY=",
         "owner": "HBlanqueto",
         "repo": "malaysia",
-        "rev": "2bf0895ebbbd19999d9eb0c285e6e961c4fda9b6",
+        "rev": "cf9a8c7b06f5ee194236dd1c64edebbce84dc2ec",
         "type": "github"
       },
       "original": {
@@ -274,11 +274,11 @@
     "malaysia-icon-theme": {
       "flake": false,
       "locked": {
-        "lastModified": 1797293763,
-        "narHash": "sha256-HQIjbrc1W7w1UHDhhfJgO7NzJx5Te05zQB7/eYmVf/E=",
+        "lastModified": 1797400709,
+        "narHash": "sha256-9k/LJ4xOxt0k84yGfQXiR5H94GWYJrDW0hLNrHXQhwA=",
         "owner": "HBlanqueto",
         "repo": "malaysia-icon-theme",
-        "rev": "66484326bf8d11b59a18e44af7695e2c20da4d8b",
+        "rev": "924cf68a72897a98d529353fc3c410304628ad0a",
         "type": "github"
       },
       "original": {

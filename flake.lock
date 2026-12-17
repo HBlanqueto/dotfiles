@@ -170,11 +170,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797383880,
-        "narHash": "sha256-jWnPZ+XPCTr7FdIPz0r1/y0LlLloZ+aVXd60OGQAxhE=",
+        "lastModified": 1797531563,
+        "narHash": "sha256-RdiH+2CVJdfH5PhGLvlrZzRCp42MzdiV1B5sYXgMisw=",
         "owner": "HBlanqueto",
         "repo": "fushi",
-        "rev": "6db727b26cd57b2754564d17b4b7e84c3fbf8af3",
+        "rev": "52f55c35a54d8762e7e7f3c193dcd81590c60d7d",
         "type": "github"
       },
       "original": {
@@ -275,11 +275,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797457057,
-        "narHash": "sha256-QPkf+tQ3Hwa5qtRY5hwnMNWpBy26yUJ173JxoHqHp2A=",
+        "lastModified": 1797531098,
+        "narHash": "sha256-8jM1B5TX1fVOOAXcR6+iyimPCi1wUb+r7KqJBvV8h9Y=",
         "owner": "HBlanqueto",
         "repo": "malaysia",
-        "rev": "c944903205f5cc5f9ea687515efd65529e0416fe",
+        "rev": "5af9f4d1c436af51aa8d8aaa072f36934af9a971",
         "type": "github"
       },
       "original": {

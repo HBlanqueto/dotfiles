@@ -283,11 +283,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797909560,
-        "narHash": "sha256-JLFfNzyZTDKJ/j5wtcLEAxEj4RqGVm4ftr54iCucCcs=",
+        "lastModified": 1797912591,
+        "narHash": "sha256-ggdnYJ2svlV2QEO/c3QqQb+2fiORnAO99Sg/110z0sI=",
         "owner": "ES-MRT",
         "repo": "malaysia",
-        "rev": "6ce4a394731d71d91e771ba42b054aca7a4a1d2e",
+        "rev": "6693ff31e67799c1d24e307e8aa7441acbf802d1",
         "type": "github"
       },
       "original": {

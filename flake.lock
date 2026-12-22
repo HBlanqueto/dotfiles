@@ -2,7 +2,10 @@
   "nodes": {
     "barrierkit": {
       "inputs": {
-        "crane": "crane",
+        "crane": [
+          "fushi",
+          "crane"
+        ],
         "nixpkgs": [
           "fushi",
           "nixpkgs"
@@ -25,7 +28,10 @@
     },
     "barrierkit_2": {
       "inputs": {
-        "crane": "crane_3",
+        "crane": [
+          "malaysia",
+          "crane"
+        ],
         "nixpkgs": [
           "malaysia",
           "nixpkgs"
@@ -54,11 +60,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796700791,
-        "narHash": "sha256-pEbf5k6aiCL19ujA6R4eM7uFfNsBdR8MJ/8uFzmSr9w=",
+        "lastModified": 1797901745,
+        "narHash": "sha256-O4l5GFgmCGLeLcpTAselXlDNScvZdnyxUJ9a6LassGQ=",
         "owner": "aaddrick",
         "repo": "claude-desktop-debian",
-        "rev": "d5d0c137a948b4db22907a32dd2eda5160e75bbb",
+        "rev": "d5637719c1f04081ced3c77f861ada4f01e90d06",
         "type": "github"
       },
       "original": {
@@ -85,11 +91,11 @@
     },
     "crane": {
       "locked": {
-        "lastModified": 1792350552,
-        "narHash": "sha256-292lvpvxTGKryKxh3/3tcIVi85CwYGdl4oOi113Sob8=",
+        "lastModified": 1797626930,
+        "narHash": "sha256-nyuiKlVSUR0uSPxoChkjRiOyr9zib9OAqIDFeCLYntU=",
         "owner": "ipetkov",
         "repo": "crane",
-        "rev": "e675a36b7377bebe41d548388a2501cbb16d380d",
+        "rev": "d34be037e76a38deabf3b0e5605781e667f806f0",
         "type": "github"
       },
       "original": {
@@ -115,11 +121,11 @@
     },
     "crane_3": {
       "locked": {
-        "lastModified": 1792350552,
-        "narHash": "sha256-292lvpvxTGKryKxh3/3tcIVi85CwYGdl4oOi113Sob8=",
+        "lastModified": 1797626930,
+        "narHash": "sha256-nyuiKlVSUR0uSPxoChkjRiOyr9zib9OAqIDFeCLYntU=",
         "owner": "ipetkov",
         "repo": "crane",
-        "rev": "e675a36b7377bebe41d548388a2501cbb16d380d",
+        "rev": "d34be037e76a38deabf3b0e5605781e667f806f0",
         "type": "github"
       },
       "original": {
@@ -165,16 +171,17 @@
     "fushi": {
       "inputs": {
         "barrierkit": "barrierkit",
+        "crane": "crane",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1797855355,
-        "narHash": "sha256-jRUcroitt89/wblfovPo9cn+jSgIecTzG8DpHvrVy50=",
+        "lastModified": 1797909614,
+        "narHash": "sha256-wWBFmwsXmK2jdLLTvOe0H/nWOzPI7D1HtUi8MyROmAE=",
         "owner": "ES-MRT",
         "repo": "fushi",
-        "rev": "2faa9e0e6d122e3f74ed0337c17974c16bc92571",
+        "rev": "d0f6ce13880024af5efe37cac060053e1fe53794",
         "type": "github"
       },
       "original": {
@@ -269,17 +276,18 @@
     "malaysia": {
       "inputs": {
         "barrierkit": "barrierkit_2",
+        "crane": "crane_3",
         "libadwaita": "libadwaita",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1797897856,
-        "narHash": "sha256-ygS1jb45bLlf5YKQPH2Dc3d/cZ8h5xMWFP70vgmNmYY=",
+        "lastModified": 1797909560,
+        "narHash": "sha256-JLFfNzyZTDKJ/j5wtcLEAxEj4RqGVm4ftr54iCucCcs=",
         "owner": "ES-MRT",
         "repo": "malaysia",
-        "rev": "688bcf0cfa02d1b226168829ed7b8f35eb282028",
+        "rev": "6ce4a394731d71d91e771ba42b054aca7a4a1d2e",
         "type": "github"
       },
       "original": {

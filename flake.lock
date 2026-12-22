@@ -11,13 +11,13 @@
       "locked": {
         "lastModified": 1797376490,
         "narHash": "sha256-3YTDB/dT3fp6FejIbkNlX7DI6ZXBRCJXaeg6OqOmEKM=",
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "barrierkit",
         "rev": "b68aaef3fe6dc156b8bb9513684c000dcb69d123",
         "type": "github"
       },
       "original": {
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "barrierkit",
         "rev": "b68aaef3fe6dc156b8bb9513684c000dcb69d123",
         "type": "github"
@@ -34,13 +34,13 @@
       "locked": {
         "lastModified": 1797211349,
         "narHash": "sha256-J+jO+DxirvkyO0VxrDpo0pa582lp53jDVyWix7IIkDI=",
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "barrierkit",
         "rev": "fbe4459b2bc27502e85d35725936f077686430ce",
         "type": "github"
       },
       "original": {
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "barrierkit",
         "rev": "fbe4459b2bc27502e85d35725936f077686430ce",
         "type": "github"
@@ -170,15 +170,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1797531563,
-        "narHash": "sha256-RdiH+2CVJdfH5PhGLvlrZzRCp42MzdiV1B5sYXgMisw=",
-        "owner": "HBlanqueto",
+        "lastModified": 1797855355,
+        "narHash": "sha256-jRUcroitt89/wblfovPo9cn+jSgIecTzG8DpHvrVy50=",
+        "owner": "ES-MRT",
         "repo": "fushi",
-        "rev": "52f55c35a54d8762e7e7f3c193dcd81590c60d7d",
+        "rev": "2faa9e0e6d122e3f74ed0337c17974c16bc92571",
         "type": "github"
       },
       "original": {
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "fushi",
         "type": "github"
       }
@@ -254,13 +254,13 @@
       "locked": {
         "lastModified": 1797444937,
         "narHash": "sha256-9F7i+Ps43ZzXQVlxZKJ2wY7H3ds3hj/jVnFKFdMtoJs=",
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "libadwaita",
         "rev": "ffcc0fcc4652f3209086a5c780ab67e058d82e0b",
         "type": "github"
       },
       "original": {
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "libadwaita",
         "rev": "ffcc0fcc4652f3209086a5c780ab67e058d82e0b",
         "type": "github"
@@ -275,15 +275,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1797535049,
-        "narHash": "sha256-4KTorCsQiIGUZMM8ChBVP5BD+lyTH0AgHamBrmQzCiI=",
-        "owner": "HBlanqueto",
+        "lastModified": 1797897856,
+        "narHash": "sha256-ygS1jb45bLlf5YKQPH2Dc3d/cZ8h5xMWFP70vgmNmYY=",
+        "owner": "ES-MRT",
         "repo": "malaysia",
-        "rev": "de8fc9630ee82139eca4b2b45f76d7de5eafb7e2",
+        "rev": "688bcf0cfa02d1b226168829ed7b8f35eb282028",
         "type": "github"
       },
       "original": {
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "ref": "the-culling-branch",
         "repo": "malaysia",
         "type": "github"
@@ -292,15 +292,15 @@
     "malaysia-icon-theme": {
       "flake": false,
       "locked": {
-        "lastModified": 1797400709,
-        "narHash": "sha256-9k/LJ4xOxt0k84yGfQXiR5H94GWYJrDW0hLNrHXQhwA=",
-        "owner": "HBlanqueto",
+        "lastModified": 1797545578,
+        "narHash": "sha256-p0poe4YrCcWQbpOmhp8SrCdYXZDXeAOuUS6WJ6uTNFk=",
+        "owner": "ES-MRT",
         "repo": "malaysia-icon-theme",
-        "rev": "924cf68a72897a98d529353fc3c410304628ad0a",
+        "rev": "78f6d7024fd82f5760cb918c79301271902838ed",
         "type": "github"
       },
       "original": {
-        "owner": "HBlanqueto",
+        "owner": "ES-MRT",
         "repo": "malaysia-icon-theme",
         "type": "github"
       }

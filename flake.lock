@@ -60,11 +60,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797901745,
-        "narHash": "sha256-O4l5GFgmCGLeLcpTAselXlDNScvZdnyxUJ9a6LassGQ=",
+        "lastModified": 1797988049,
+        "narHash": "sha256-IK+lqWZAqaxbrIqb+I2hgcKI2W893AEFvslOfMXR1RU=",
         "owner": "aaddrick",
         "repo": "claude-desktop-debian",
-        "rev": "d5637719c1f04081ced3c77f861ada4f01e90d06",
+        "rev": "c96ef07a397af002bff0c10c567f78f2de11607f",
         "type": "github"
       },
       "original": {
@@ -177,11 +177,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797909614,
-        "narHash": "sha256-wWBFmwsXmK2jdLLTvOe0H/nWOzPI7D1HtUi8MyROmAE=",
+        "lastModified": 1798083058,
+        "narHash": "sha256-n1Ea/IkL3ZW2+jFTSOkOTMGIAIIM+BNYyPRcfsI4tvs=",
         "owner": "ES-MRT",
         "repo": "fushi",
-        "rev": "d0f6ce13880024af5efe37cac060053e1fe53794",
+        "rev": "fe5204f26d07ad0b64be46c0664678359c63ac97",
         "type": "github"
       },
       "original": {
@@ -259,17 +259,17 @@
     "libadwaita": {
       "flake": false,
       "locked": {
-        "lastModified": 1797444937,
-        "narHash": "sha256-9F7i+Ps43ZzXQVlxZKJ2wY7H3ds3hj/jVnFKFdMtoJs=",
+        "lastModified": 1797998933,
+        "narHash": "sha256-mD3jvZR4Sy9mf9tE2mfQHJai3/7KsM84RqxJUI1dmXQ=",
         "owner": "ES-MRT",
         "repo": "libadwaita",
-        "rev": "ffcc0fcc4652f3209086a5c780ab67e058d82e0b",
+        "rev": "682d5bc41aba73185d85bbff5864a3d16f9b03eb",
         "type": "github"
       },
       "original": {
         "owner": "ES-MRT",
         "repo": "libadwaita",
-        "rev": "ffcc0fcc4652f3209086a5c780ab67e058d82e0b",
+        "rev": "682d5bc41aba73185d85bbff5864a3d16f9b03eb",
         "type": "github"
       }
     },
@@ -283,11 +283,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797914327,
-        "narHash": "sha256-wd+S6yha3OeQzC2HtB0xqXuG9g6KQB55W7w7dGX0pis=",
+        "lastModified": 1798090134,
+        "narHash": "sha256-vIA4sBdp8pSVEQWI2gZL5R+s0GLFeN24mTaNKBVlUHM=",
         "owner": "ES-MRT",
         "repo": "malaysia",
-        "rev": "0e34c066c9f2d6a07f5dba6cf80fbd3d4e314db3",
+        "rev": "64f33856165edeadd2d79514e4a78f732f498af7",
         "type": "github"
       },
       "original": {

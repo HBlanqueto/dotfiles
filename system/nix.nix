@@ -26,6 +26,12 @@
     };
   };
 
+  # Builds yield the CPU to the desktop. The weight only counts against user.slice from a top-level slice.
+  systemd = {
+    slices.nix.sliceConfig.CPUWeight = "idle";
+    services.nix-daemon.serviceConfig.Slice = "nix.slice";
+  };
+
   system.extraDependencies = lib.mapAttrsToList (_: i: i.outPath) (
     lib.filterAttrs (n: _: n != "self") inputs
   );

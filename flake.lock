@@ -177,11 +177,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798250555,
-        "narHash": "sha256-ssKtnjGt+qoOZVp1bZrdSnFNzDx16oLZmGVW5ar378E=",
+        "lastModified": 1798257904,
+        "narHash": "sha256-u6oM57G/scFZcIm3PqhHTuv46DmC0/cgNVl6Nnu9mQI=",
         "owner": "ES-MRT",
         "repo": "fushi",
-        "rev": "d193841eef81968b0b2ff7bfbccb940249c5628d",
+        "rev": "329a570a2a1d0715ed46e17017f7e2096231b888",
         "type": "github"
       },
       "original": {

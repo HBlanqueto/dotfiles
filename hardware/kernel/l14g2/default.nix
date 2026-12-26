@@ -23,14 +23,5 @@ in
       assertion = a.assertion kernel.config;
       inherit (a) message;
     }) config.system.requiredKernelConfig;
-
-    # scx_lavd in Auto mode (--autopilot): it moves between powersave and performance with the load.
-    services.scx-loader = {
-      enable = true;
-      config = {
-        default_sched = "scx_lavd";
-        default_mode = "Auto";
-      };
-    };
   };
 }

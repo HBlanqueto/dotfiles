@@ -1,4 +1,4 @@
-# Linux 7.3.8 trimmed for the ThinkPad L14 Gen 2a (Ryzen 5 PRO 5650U), built with Clang ThinLTO.
+# Linux 7.3.11 trimmed for the ThinkPad L14 Gen 2a (Ryzen 5 PRO 5650U), built with Clang ThinLTO.
 # Patches in ./patches (exported from the old topic/l14g2 branch); config in ./l14g2.config.
 { pkgs, lib }:
 
@@ -9,11 +9,11 @@ let
   configfile = ./l14g2.config;
 in
 (pkgs.linuxManualConfig {
-  version = "7.3.8";
-  modDirVersion = "7.3.8";
+  version = "7.3.11";
+  modDirVersion = "7.3.11";
   src = pkgs.fetchurl {
-    url = "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz";
-    hash = "sha256-kuEY837JlxuyD5EUTMWQf6xK94mfYBCWgc4kYuDiLuw=";
+    url = "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz";
+    hash = "sha256-gROyLUDzuXEoPhNOXGZrOtfzh02cHpu8A1bKP/bPxl4=";
   };
   kernelPatches = map (p: {
     name = lib.removeSuffix ".patch" (baseNameOf p);
